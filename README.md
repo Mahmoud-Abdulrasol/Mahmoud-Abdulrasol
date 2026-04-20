@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋 I'm Mahmoud
 
-<!--
-**Mahmoud-Abdulrasol/Mahmoud-Abdulrasol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Front-End Developer | Angular Enthusiast | Aspiring Full-Stack (.NET)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🎓 Graduate of Faculty of Arts – Cairo University (2025)
+- 💡 Passionate about Web Development and building clean UI
+- 🚀 Currently learning Backend with .NET (Route Academy)
+- 🌱 Improving my English at Gateway
+- 🎯 Goal: Become a strong Full-Stack Developer
+
+---
+
+## 🛠️ Skills
+- HTML, CSS, JavaScript, TypeScript
+- Angular
+- Bootstrap, Tailwind CSS
+- Git & GitHub
+- Basics of .NET Backend (in progress)
+
+---
+
+## 📚 Currently Learning
+- Advanced Angular
+- .NET Backend Development
+- English Communication Skills
+
+  
+## 📫 Contact Me
+- Email: mahmoudabdoadm@gmail.com  
+- LinkedIn: (https://www.linkedin.com/in/mahmoud-abdl-rasol-mostafa-609974262/)
+
+## ⚡ Fun Fact
+I believe consistency beats talent when talent doesn’t work hard 💪
