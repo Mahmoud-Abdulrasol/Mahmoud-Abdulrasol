@@ -35,4 +35,4 @@
 ## ⚡ Fun Fact
 I believe consistency beats talent when talent doesn’t work hard 💪
 
-DownLoad My CV:Mahmoud_AbdElRasoul.pdf
+DownLoad My CV:https://github.com/Mahmoud-Abdulrasol/Mahmoud-Abdulrasol/blob/0030180e198e6955b65b60da5cc0a7d09c7b8186/Mahmoud_AbdElRasoul.pdf
